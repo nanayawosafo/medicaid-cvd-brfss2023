@@ -1,0 +1,13 @@
+pandas>=2.0
+numpy
+scipy
+pyarrow
+statsmodels
+scikit-learn
+xgboost
+shap
+geopandas
+libpysal
+esda
+matplotlib
+samplics==0.6.0
